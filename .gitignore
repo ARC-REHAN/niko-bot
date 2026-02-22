@@ -1,0 +1,5 @@
+.idea/
+__pycache__/
+orders.db
+~$orders.db
+.env
