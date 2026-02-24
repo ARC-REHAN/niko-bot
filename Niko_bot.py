@@ -5,7 +5,8 @@ import random
 import sqlite3
 
 # Replace these with your credentials and chat IDs
-TOKEN = '8585236889:AAE5BRs-FML-Uran3E2n_deEqMeyN78NbQA'
+import os
+TOKEN = os.getenv("8585236889:AAFO-a1cZ6rwWBuMRTaIQxFe95Wd641BJFo")
 OWNER_CHAT_ID = 123456789  # Shop owner Telegram ID
 DELIVERY_CHAT_ID = 987654321  # Delivery staff Telegram ID
 
